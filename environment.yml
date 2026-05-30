@@ -1,0 +1,16 @@
+name: /Users/nidhisharma/Documents/100_days_100_projects/2_Heart_Disease_Prediction/env
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy
+  - pandas
+  - seaborn
+  - matplotlib
+  - scikit-learn
+  - pip
+  - pip:
+    - ipython==8.22.2
+    - ipykernel==6.29.4
+    - jupyterlab
